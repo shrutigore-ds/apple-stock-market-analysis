@@ -34,8 +34,3 @@ This project analyzes Apple's historical stock market data using SQL and MySQL W
 - Highest within-year return: 2004 (+202.63%)
 - Lowest within-year return: 2000 (-73.42%)
 
-## Important Note
-Returns and risk metrics were calculated using the closing price. The annualized return is based on average daily returns multiplied by 252 trading days. The Sharpe ratio assumes a 0% risk-free rate.
-
-## Skills Demonstrated
-SQL querying, data cleaning, window functions, CTEs, aggregate functions, financial analysis, and data interpretation.
